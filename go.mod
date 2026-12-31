@@ -1,6 +1,6 @@
 module github.com/akiomik/xk6-nostr
 
-go 1.21.3
+go 1.25.0
 
 require (
 	github.com/nbd-wtf/go-nostr v0.24.2
@@ -41,7 +41,7 @@ require (
 	github.com/tidwall/pretty v1.2.1 // indirect
 	golang.org/x/exp v0.0.0-20221106115401-f9659909a136 // indirect
 	golang.org/x/sys v0.11.0 // indirect
-	golang.org/x/text v0.12.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.3.0 // indirect
 	gopkg.in/guregu/null.v3 v3.3.0 // indirect
 )
